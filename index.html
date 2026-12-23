@@ -97,6 +97,12 @@ button{font:inherit;cursor:pointer}
 .dock b{color:var(--gold);font-size:17px;letter-spacing:1px}
 .dock a{flex:0 0 auto;min-width:130px}
 .toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--deep);padding:10px 18px;border-radius:99px;font-weight:600;z-index:30;display:none}
+.howto{background:#f4ecd8}
+.howto .wrap{display:flex;gap:22px;align-items:center;padding-block:22px;flex-wrap:wrap}
+.howto video{width:200px;aspect-ratio:9/16;border-radius:16px;background:#0f2a21;box-shadow:0 6px 20px rgba(0,0,0,.18);flex:none}
+.howto h2{margin:0 0 8px;font-size:24px;color:#0f2a21}
+.howto ol{margin:0;padding-inline-start:22px;line-height:1.9;color:#2b2b2b}
+.howto ol b{color:#0f2a21}
 footer{background:var(--deep);color:#cfc6ad;font-size:14px}
 footer .wrap{padding-block:22px;display:grid;gap:6px}
 @media(max-width:820px){.hero .wrap,.dbody{grid-template-columns:minmax(0,1fr)}.heroimg{aspect-ratio:16/10}.player{max-width:380px}}
@@ -116,6 +122,21 @@ footer .wrap{padding-block:22px;display:grid;gap:6px}
     <div class="heroimg"><img src="img/lima0.jpg" alt="غرفة في فندق ليمة الذهبي ٢"><em>غرفة في ليمة الذهبي ٢</em></div>
   </div>
 </header>
+
+<section class="howto" aria-label="طريقة الحجز">
+  <div class="wrap">
+    <video src="v/howto.mp4" poster="img/howto.jpg" controls playsinline preload="none"></video>
+    <div>
+      <h2>كيف تحجز؟ (١٧ ثانية)</h2>
+      <ol>
+        <li>اختر الفندق اللي يناسبك من القائمة تحت</li>
+        <li>شوف الصور والمقطع وموقعه على الخريطة</li>
+        <li>اضغط «شوف الأسعار واحجز» وحط تاريخك</li>
+        <li>وقت الحجز حط الكود <b dir="ltr">ZYD11</b></li>
+      </ol>
+    </div>
+  </div>
+</section>
 
 <div class="tools">
   <div class="wrap">
