@@ -116,6 +116,14 @@ button{font:inherit;cursor:pointer}
 .guide .help{margin-top:16px;padding:14px;border-radius:14px;background:var(--deep);color:#f4ecd8}
 .guide .help p{margin:0}
 .howto a.gl,.box a.gl{color:var(--gold2);font-weight:600}
+.biz .nums{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin:0 0 16px}
+.biz .nums div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.biz .nums b{display:block;font-family:"Readex Pro";font-size:30px;color:var(--gold2)}
+.biz ul{margin:0 0 16px;padding-inline-start:20px;line-height:1.9}
+.biz .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.biz .cta a{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;color:#fff;text-decoration:none;font-weight:600}
+.biz .cta .fb{background:#1877f2}.biz .cta .ig{background:#c13584}
+.biz small{display:block;color:var(--mute);margin-top:10px}
 footer{background:var(--deep);color:#cfc6ad;font-size:14px}
 footer .wrap{padding-block:22px;display:grid;gap:6px}
 @media(max-width:820px){.hero .wrap,.dbody{grid-template-columns:minmax(0,1fr)}.heroimg{aspect-ratio:16/10}.player{max-width:380px}}
@@ -188,12 +196,33 @@ footer .wrap{padding-block:22px;display:grid;gap:6px}
   <div class="help"><p>إذا وقفت في أي خطوة، راسلنا على الخاص ونمشي معك لين تخلص الحجز. ولا ترسل بيانات بنكك أو صورة هويتك لأي أحد.</p></div>
 </section>
 
+<section class="guide biz wrap" id="hotels" aria-label="تسويق الفنادق">
+  <h2>عندك فندق في مكة؟ نسوّق له</h2>
+  <p class="lead">نسوي لفندقك مقاطع قصيرة بصوره الحقيقية وسعره، وننشرها في صفحاتنا في فيسبوك وانستقرام وتيك توك ويوتيوب، ونرد على الناس اللي يسألون عنه.</p>
+  <div class="nums">
+    <div><b>٥٣٬٩١٠</b>مشاهدة لمقطع واحد في فيسبوك (ليمة الذهبي ٢)</div>
+    <div><b>٣٦٠</b>تعليق على نفس المقطع، أغلبهم يسألون عن السعر والحجز</div>
+    <div><b>٣٥٬١٦٢</b>مشاهدة لمقطع أبراج الجنادرية</div>
+    <div><b>٢٨</b>فندق في موقعنا لكل واحد صفحة</div>
+  </div>
+  <ul>
+    <li>مقطع من ٢٥ إلى ٤٠ ثانية بصوت سعودي، فيه السعر والمسافة عن الحرم.</li>
+    <li>صفحة لفندقك هنا فيها الصور والمقطع والخريطة. مثال: <a class="gl" href="#lima" style="color:var(--gold2);font-weight:600">صفحة ليمة الذهبي ٢</a></li>
+    <li>اللي يعلّق على المقطع يوصله رابط فندقك على الخاص، ونرد على أسئلتهم عن السعر والمسافة والباص.</li>
+  </ul>
+  <div class="help"><p>راسلنا وقل لنا اسم فندقك وموقعه، ونرسل لك فكرة المقطع.</p>
+    <div class="cta"><a class="fb" href="https://m.me/haramainstay.2026" target="_blank" rel="noopener">راسلنا في فيسبوك</a><a class="ig" href="https://ig.me/m/haramainstay0" target="_blank" rel="noopener">راسلنا في انستقرام</a></div>
+  </div>
+  <small>الأرقام من صفحاتنا لين ديسمبر ٢٠٢٦.</small>
+</section>
+
 <footer>
   <div class="wrap">
     <div>الحجز يتم في موقع بيدن روم. الأسعار تتغير حسب التاريخ وعدد الأشخاص.</div>
     <div>الأسعار المكتوبة في المقاطع كانت وقت نشرها، وشوف السعر الحين من زر الحجز.</div>
     <div>لا ترسل بيانات بنكية أو صورة هويتك لأي أحد.</div>
     <div>واتساب بيدن روم: <span dir="ltr">+966 12 528 0777</span></div>
+    <div><a href="#hotels" style="color:var(--gold)">عندك فندق؟ نسوّق له</a></div>
     <div>تابعنا</div>
     <nav class="soc" aria-label="حساباتنا"><a class="tt" href="https://www.tiktok.com/@haramainstay0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.9 3.8 4.2 4v3.2c-1.5 0-2.9-.4-4.2-1.2v6.3c0 3.6-2.6 6-5.9 6-3.3 0-5.8-2.5-5.8-5.7 0-3.5 3-6 6.6-5.6v3.3c-1.6-.4-3.2.6-3.2 2.3 0 1.4 1.1 2.4 2.4 2.4 1.5 0 2.6-1.1 2.6-2.9V3h3.3z"/></svg>تيك توك</a><a class="ig" href="https://www.instagram.com/haramainstay0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17.1 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 2.5c-2.6 0-2.9 0-3.9.1-3.5.2-5.4 2.1-5.6 5.6-.1 1-.1 1.3-.1 3.8s0 2.9.1 3.9c.2 3.5 2.1 5.4 5.6 5.6 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.2 5.4-2.1 5.6-5.6.1-1 .1-1.3.1-3.9s0-2.8-.1-3.8c-.2-3.5-2.1-5.4-5.6-5.6-1-.1-1.3-.1-3.9-.1zm0 1.7c2.5 0 2.8 0 3.8.1 2.5.1 3.7 1.3 3.8 3.8.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.7-3.8 3.8-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.5-.1-3.7-1.3-3.8-3.8-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8C4.3 5.6 5.5 4.4 8 4.3c1-.1 1.3-.1 4-.1z"/></svg>انستقرام</a><a class="fb" href="https://www.facebook.com/haramainstay.2026" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21.5v-8h2.7l.4-3.2h-3.1V8.3c0-.9.3-1.5 1.6-1.5h1.6V4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6v3.2h2.7v8h3.2z"/></svg>فيسبوك</a><a class="yt" href="https://www.youtube.com/@haramainstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>يوتيوب</a><a class="sc" href="https://www.snapchat.com/add/haramainstay0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c2.7 0 4.7 2.1 4.6 4.9l-.1 2.2c.5.2 1.1 0 1.6-.2.5-.2 1.1.2.9.7-.3.7-1.5.9-2.2 1.3.6 1.9 2.2 3.4 4 3.9.3.1.4.5.1.7-.6.4-1.5.5-2.1.7-.2.5 0 1.1-.6 1.1-.7 0-1.6-.3-2.6.2-1.1.6-2 1.7-3.6 1.7s-2.5-1.1-3.6-1.7c-1-.5-1.9-.2-2.6-.2-.6 0-.4-.6-.6-1.1-.6-.2-1.5-.3-2.1-.7-.3-.2-.2-.6.1-.7 1.8-.5 3.4-2 4-3.9-.7-.4-1.9-.6-2.2-1.3-.2-.5.4-.9.9-.7.5.2 1.1.4 1.6.2l-.1-2.2C7.3 4.9 9.3 2.8 12 2.8z"/></svg>سناب شات</a></nav>
   </div>
