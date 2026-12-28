@@ -886,5 +886,40 @@
     "poster": "v/awtad2.jpg",
     "url": "https://www.bedinroom.com/hotels/united-awtad-hotel-2",
     "maps": "https://www.google.com/maps/search/?api=1&query=21.428256,39.854467"
+  },
+  {
+    "k": "nozul",
+    "name": "نزل عبدالحميد أحمد صقر ٢ (المدينة المنورة)",
+    "area": "المدينة المنورة، حي قربان",
+    "dist": "١٫٢ كم",
+    "to": "عن المسجد النبوي",
+    "dn": 1.2,
+    "stars": 1,
+    "addr": "حي قربان، شارع الحشرج بن الأشهب، المدينة المنورة",
+    "amen": [
+      "خدمة المواصلات",
+      "إنترنت",
+      "المصاعد",
+      "مكيف هواء"
+    ],
+    "notes": [
+      "حجز بالسرير في غرفة مشتركة: غرف للرجال وغرف للنساء",
+      "الحمام خارج الغرفة",
+      "توصيل للمسجد النبوي",
+      "فيه غرف لثلاثة وأربعة أشخاص"
+    ],
+    "price": "مثلًا سرير لشخص واحد، ليلة ٣٠ ديسمبر: ٣٥ ريال، وأسبوع (٣ إلى ١٠ يناير): ٢٥١ ريال، بدون وجبات",
+    "cw": "الكود",
+    "imgs": [
+      "img/nozul0.jpg",
+      "img/nozul1.jpg",
+      "img/nozul2.jpg",
+      "img/nozul3.jpg",
+      "img/nozul4.jpg"
+    ],
+    "video": "v/nozul.mp4",
+    "poster": "v/nozul.jpg",
+    "url": "https://www.bedinroom.com/hotels/abdulhamid-ahmad-saqr-hostel-2",
+    "maps": "https://www.google.com/maps/search/?api=1&query=24.4564836,39.6182555"
   }
 ]

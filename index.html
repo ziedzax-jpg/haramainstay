@@ -249,7 +249,7 @@ function grid(){
   $('count').textContent=list.length+' فندق';
   $('grid').innerHTML=list.map(h=>`
   <button class="card" type="button" data-k="${esc(h.k)}">
-    <div class="ph"><img loading="lazy" src="${esc(h.imgs[0])}" alt="${esc(h.name)}"><span class="pill">${esc(h.dist?h.dist+' عن الحرم':'جدة')}</span><span class="vid">▶ مقطع</span></div>
+    <div class="ph"><img loading="lazy" src="${esc(h.imgs[0])}" alt="${esc(h.name)}"><span class="pill">${esc(h.dist?h.dist+' '+(h.to||'عن الحرم'):'جدة')}</span><span class="vid">▶ مقطع</span></div>
     <div class="tx">
       <h3>${esc(h.name)}</h3>
       <div class="meta"><span>${esc(h.area)}</span>${h.rating?`<span class="r">تقييم ${esc(h.rating)}/10</span>`:''}</div>
@@ -271,7 +271,7 @@ function open(k,push){
     <div>
       <h2>${esc(h.name)}</h2>
       <div class="facts">
-        ${h.dist?`<span class="g">${esc(h.dist)} عن الحرم</span>`:''}
+        ${h.dist?`<span class="g">${esc(h.dist)} ${esc(h.to||'عن الحرم')}</span>`:''}
         <span>${esc(h.area)}</span>
         ${h.stars?`<span>${esc(stars(h.stars))}</span>`:''}
         ${h.rating?`<span>تقييم ${esc(h.rating)}/10${h.reviews?` (${esc(h.reviews)} تقييم)`:''}</span>`:''}
