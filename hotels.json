@@ -1156,5 +1156,101 @@
   "poster": "v/afaq.jpg",
   "url": "https://www.bedinroom.com/hotels/afaq-al-eiman-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=24.4568358,39.6162882"
+ },
+ {
+  "k": "nasamat",
+  "name": "نسمات المدينة",
+  "area": "المدينة المنورة، حي بني معاوية",
+  "dist": "١٫٨ كم",
+  "dn": 1.8,
+  "stars": 1,
+  "addr": "الشفاء بنت عوف، حي بني معاوية، المدينة المنورة",
+  "amen": [
+   "خدمة المواصلات",
+   "واي فاي مجاني",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "تقييم النزلاء ٩٫٥ من ١٠ (١٥ تقييم)",
+   "توصيل من وإلى المسجد النبوي في أوقات الصلاة",
+   "جناح غرفتين لخمسة أشخاص",
+   "الحجز مدفوع مسبقًا وغير قابل للإلغاء"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لشخصين ٣١٥ ريال، لـ٤ أشخاص ٤٢٠ ريال، وجناح لـ٥ أشخاص ٦٣٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/nasamat0.jpg",
+   "img/nasamat1.jpg",
+   "img/nasamat2.jpg",
+   "img/nasamat3.jpg",
+   "img/nasamat4.jpg"
+  ],
+  "video": "v/nasamat.mp4",
+  "poster": "v/nasamat.jpg",
+  "url": "https://www.bedinroom.com/hotels/nasamat-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=24.4698885,39.6313159"
+ },
+ {
+  "k": "salam",
+  "name": "آفاق السلام الذهبي",
+  "area": "المدينة المنورة، سلامة بن غياض",
+  "dist": "١ كم",
+  "dn": 1.0,
+  "stars": 1,
+  "addr": "سلامة بن غياض، المدينة المنورة",
+  "amen": [
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "تقييم النزلاء ٩٫٢ من ١٠ (٢٨ تقييم)",
+   "غرف لشخصين و٣ و٤ أشخاص",
+   "الحجز مدفوع مسبقًا وغير قابل للإلغاء"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لشخصين أو ٣ أشخاص ٣٠٠ ريال، لـ٤ أشخاص ٣٣٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/salam0.jpg",
+   "img/salam1.jpg",
+   "img/salam2.jpg",
+   "img/salam3.jpg",
+   "img/salam4.jpg"
+  ],
+  "video": "v/salam.mp4",
+  "poster": "v/salam.jpg",
+  "url": "https://www.bedinroom.com/hotels/afaq-al-salam-al-zahabi-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=24.466604,39.5977307"
+ },
+ {
+  "k": "marjan",
+  "name": "المرجان الذهبي",
+  "area": "المدينة المنورة، المناخة",
+  "dist": "١٠٠ متر",
+  "dn": 0.1,
+  "stars": 1,
+  "addr": "عمرو بن العاص، المناخة، المدينة المنورة",
+  "amen": [
+   "إنترنت",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "تقريبًا ١٠٠ متر عن المسجد النبوي",
+   "نفس السعر لشخصين و٣ و٤ أشخاص",
+   "الحجز مدفوع مسبقًا وغير قابل للإلغاء"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: الغرفة لشخصين أو ٣ أو ٤ أشخاص ٥٨٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/marjan0.jpg",
+   "img/marjan1.jpg",
+   "img/marjan2.jpg",
+   "img/marjan3.jpg",
+   "img/marjan4.jpg"
+  ],
+  "video": "v/marjan.mp4",
+  "poster": "v/marjan.jpg",
+  "url": "https://www.bedinroom.com/hotels/hotel-marjan-al-dahabi",
+  "maps": "https://www.google.com/maps/search/?api=1&query=24.4708529,39.6046685"
  }
 ]
