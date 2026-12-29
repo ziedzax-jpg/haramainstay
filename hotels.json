@@ -1021,5 +1021,74 @@
   "poster": "v/multaqa.jpg",
   "url": "https://www.bedinroom.com/hotels/multaqa-alaiman-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=21.3946581,39.8777524"
+ },
+ {
+  "k": "sadan",
+  "name": "سدان محبس الجن",
+  "area": "مكة المكرمة، العزيزية (محبس الجن)",
+  "dist": "١٫٢ كم",
+  "dn": 1.2,
+  "stars": 1,
+  "addr": "شارع الرحمة، محبس الجن، العزيزية، مكة المكرمة",
+  "amen": [
+   "خدمة المواصلات",
+   "إنترنت",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "قدام الفندق موقف باصات محبس الجن، توصل للحرم عند باب علي",
+   "جناح غرفتين ومطبخ لتسعة أشخاص",
+   "غرفة عائلية لخمسة أشخاص",
+   "الدفع عند الوصول"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لـ٤ أشخاص ١٥٠ ريال، لـ٥ أشخاص ١٥٠ ريال، وجناح لـ٩ أشخاص ٣١٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/sadan0.jpg",
+   "img/sadan1.jpg",
+   "img/sadan2.jpg",
+   "img/sadan3.jpg",
+   "img/sadan4.jpg"
+  ],
+  "video": "v/sadan.mp4",
+  "poster": "v/sadan.jpg",
+  "url": "https://www.bedinroom.com/hotels/sadan-hotel-mahbas-al-jinn",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.4224068,39.8509979"
+ },
+ {
+  "k": "royal",
+  "name": "أفاق رويال المسار",
+  "area": "مكة المكرمة، الرصيفة (السماحة)",
+  "dist": "٣٫٧ كم",
+  "dn": 3.7,
+  "stars": 1,
+  "addr": "السماحة، الرصيفة، مكة المكرمة",
+  "amen": [
+   "مطعم",
+   "إنترنت",
+   "المصاعد",
+   "مكيف هواء",
+   "موقف سيارات حسب التوفر"
+  ],
+  "notes": [
+   "نفس السعر لشخصين و٣ و٤ أشخاص",
+   "الغرفة الثلاثية والرباعية غرفة ثنائية مع سرير أو سريرين إضافيين",
+   "الحجز مدفوع مسبقًا وغير قابل للإلغاء",
+   "الحرم يحتاج مواصلات"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: الغرفة لشخصين أو ٣ أو ٤ أشخاص ٧٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/royal0.jpg",
+   "img/royal1.jpg",
+   "img/royal2.jpg",
+   "img/royal3.jpg",
+   "img/royal4.jpg"
+  ],
+  "video": "v/royal.mp4",
+  "poster": "v/royal.jpg",
+  "url": "https://www.bedinroom.com/hotels/afaq-royal-almassar-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.4131984,39.7917801"
  }
 ]
