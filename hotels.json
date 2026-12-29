@@ -1090,5 +1090,71 @@
   "poster": "v/royal.jpg",
   "url": "https://www.bedinroom.com/hotels/afaq-royal-almassar-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=21.4131984,39.7917801"
+ },
+ {
+  "k": "hejaz",
+  "name": "الحجاز المباركة",
+  "area": "المدينة المنورة، مسجد الدرع",
+  "dist": "١٫٦ كم",
+  "dn": 1.6,
+  "stars": 1,
+  "addr": "تقاطع شارع الملك فهد مع شارع سيد الشهداء، مسجد الدرع، المدينة المنورة",
+  "amen": [
+   "توصيل مجاني للمسجد النبوي",
+   "إنترنت",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "توصيل مجاني من وإلى المسجد النبوي",
+   "غرف لشخصين و٣ و٤ أشخاص",
+   "وجبة غداء متوفرة بـ٢٠ ريال للشخص",
+   "الدفع عند الوصول"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لشخصين ٢١٠ ريال، لـ٣ أشخاص ٢٢٠ ريال، لـ٤ أشخاص ٢٣٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/hejaz0.jpg",
+   "img/hejaz1.jpg",
+   "img/hejaz2.jpg",
+   "img/hejaz3.jpg",
+   "img/hejaz4.jpg"
+  ],
+  "video": "v/hejaz.mp4",
+  "poster": "v/hejaz.jpg",
+  "url": "https://www.bedinroom.com/hotels/al-hejaz-al-mubarak-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=24.4877301,39.6095059"
+ },
+ {
+  "k": "afaq",
+  "name": "أفاق الإيمان",
+  "area": "المدينة المنورة، قربان",
+  "dist": "٨٠٠ متر",
+  "dn": 0.8,
+  "stars": 1,
+  "addr": "قربان، شارع عمر بن عبدالعزيز، المدينة المنورة",
+  "amen": [
+   "إنترنت",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "تقييم النزلاء ٩٫١ من ١٠ (١٨ تقييم)",
+   "نفس السعر لشخصين و٣ و٤ أشخاص",
+   "الغرفة الثلاثية والرباعية غرفة ثنائية مع سرير أو سريرين إضافيين",
+   "الحجز مدفوع مسبقًا وغير قابل للإلغاء"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: الغرفة لشخصين أو ٣ أو ٤ أشخاص ٢٧٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/afaq0.jpg",
+   "img/afaq1.jpg",
+   "img/afaq2.jpg",
+   "img/afaq3.jpg",
+   "img/afaq4.jpg"
+  ],
+  "video": "v/afaq.mp4",
+  "poster": "v/afaq.jpg",
+  "url": "https://www.bedinroom.com/hotels/afaq-al-eiman-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=24.4568358,39.6162882"
  }
 ]
