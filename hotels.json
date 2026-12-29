@@ -954,5 +954,38 @@
   "poster": "v/mawasim.jpg",
   "url": "https://www.bedinroom.com/hotels/mawasim-alkhair-international-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=21.4260413,39.8070094"
+ },
+ {
+  "k": "manarat",
+  "name": "منارة البيت",
+  "area": "مكة المكرمة، حي الجميزة",
+  "dist": "١٫٢ كم",
+  "dn": 1.2,
+  "stars": 1,
+  "addr": "الجميزة، شارع ذاخر، مكة المكرمة",
+  "amen": [
+   "إنترنت",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "توصيل مجاني في أوقات الصلاة لمواقف غزة",
+   "تقييم النزلاء ٩ من ١٠ من أكثر من ٧٠ تقييم",
+   "غرف لشخصين و٣ و٤ و٥ أشخاص",
+   "الدفع عند الوصول"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لشخصين ٩٠ ريال، لـ٤ أشخاص ١١٠ ريال، لـ٥ أشخاص ١٢٠ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/manarat0.jpg",
+   "img/manarat1.jpg",
+   "img/manarat2.jpg",
+   "img/manarat3.jpg",
+   "img/manarat4.jpg"
+  ],
+  "video": "v/manarat.mp4",
+  "poster": "v/manarat.jpg",
+  "url": "https://www.bedinroom.com/hotels/manarat-elbait-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.4404269,39.8341853"
  }
 ]
