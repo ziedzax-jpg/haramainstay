@@ -987,5 +987,39 @@
   "poster": "v/manarat.jpg",
   "url": "https://www.bedinroom.com/hotels/manarat-elbait-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=21.4404269,39.8341853"
+ },
+ {
+  "k": "multaqa",
+  "name": "ملتقى الإيمان ٢",
+  "area": "مكة المكرمة، حي الجامعة (العزيزية)",
+  "dist": "٦ كم",
+  "dn": 6,
+  "stars": 2,
+  "addr": "شارع الشيخ عبدالله خياط، الجامعة، مكة المكرمة",
+  "amen": [
+   "إنترنت",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "جناح ٣ غرف و٣ حمامات لسبعة أشخاص",
+   "جناح غرفتين وحمامين لخمسة أشخاص",
+   "غرف لشخصين و٣ و٤ أشخاص",
+   "الدفع عند الوصول",
+   "الحرم يحتاج مواصلات"
+  ],
+  "price": "مثلًا ليلة ١٢ يناير: لشخصين ٥٩ ريال، لـ٤ أشخاص ٧٣ ريال، وجناح لـ٧ أشخاص ١٨٧ ريال، بدون وجبات",
+  "cw": "الكود",
+  "imgs": [
+   "img/multaqa0.jpg",
+   "img/multaqa1.jpg",
+   "img/multaqa2.jpg",
+   "img/multaqa3.jpg",
+   "img/multaqa4.jpg"
+  ],
+  "video": "v/multaqa.mp4",
+  "poster": "v/multaqa.jpg",
+  "url": "https://www.bedinroom.com/hotels/multaqa-alaiman-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.3946581,39.8777524"
  }
 ]
