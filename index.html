@@ -106,6 +106,12 @@ button{font:inherit;cursor:pointer}
 .guide{padding-block:26px;scroll-margin-top:130px}
 .guide h2{font-size:24px;margin-bottom:6px}
 .guide>p.lead{margin:0 0 16px;color:var(--mute)}
+.appvid{display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:16px;margin:0 0 22px}
+.appvid video{width:220px;aspect-ratio:9/16;border-radius:14px;background:#0f2a21;flex:none}
+.appvid div{flex:1;min-width:220px}
+.appvid h3{margin:0 0 6px;font-size:20px}
+.appvid p{margin:0 0 6px;line-height:1.8}
+.websub{margin:0 0 6px;font-size:20px}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));counter-reset:s}
 .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
 .steps li p{margin:0;line-height:1.8}
@@ -155,7 +161,7 @@ footer .wrap{padding-block:22px;display:grid;gap:6px}
         <li>اضغط «شوف الأسعار واحجز»، يفتح لك موقع بيدن روم</li>
         <li>في بيدن روم تحجز: اختر تاريخك وعددكم، وتأكد إن الكود <b dir="ltr">ZYD11</b> مكتوب</li>
       </ol>
-      <p style="margin:10px 0 0"><a href="#book" class="gl">شرح الحجز في بيدن روم خطوة بخطوة بالصور ↓</a></p>
+      <p style="margin:10px 0 0"><a href="#book" class="gl">شرح الحجز في بيدن روم بالفيديو والصور ↓</a></p>
     </div>
   </div>
 </section>
@@ -179,7 +185,16 @@ footer .wrap{padding-block:22px;display:grid;gap:6px}
 </main>
 
 <section class="guide wrap" id="book" aria-label="شرح الحجز في بيدن روم">
-  <h2>كيف تحجز في موقع بيدن روم؟</h2>
+  <h2>كيف تحجز في بيدن روم؟</h2>
+  <div class="appvid">
+    <video src="v/app-booking.mp4" poster="img/app-booking.jpg" controls playsinline preload="none"></video>
+    <div>
+      <h3>تحب تحجز من تطبيق بيدن روم؟</h3>
+      <p>شوف هذا المقطع، يشرح الحجز من التطبيق خطوة خطوة: تحمّل التطبيق، تسجّل دخولك، تحط الكود <b dir="ltr">ZYD11</b>، وتختار الدفع عند الوصول.</p>
+      <p>وإذا تبي تحجز من الموقع، الشرح بالصور تحت.</p>
+    </div>
+  </div>
+  <h3 class="websub">الحجز من موقع بيدن روم بالصور</h3>
   <p class="lead">هذي صور حقيقية من موقع بيدن روم على الجوال. الأسعار اللي في الصور مثال لليلة ١٠ يناير، وتتغير حسب التاريخ.</p>
   <ol class="steps">
     <li><p>لما يفتح الموقع يسألك «المتابعة في التطبيق؟». اضغط «المتابعة على الويب»، أو افتح التطبيق إذا عندك.</p><img src="img/guide/g1.jpg" width="600" height="315" loading="lazy" alt="نافذة المتابعة في التطبيق، وتحتها زر المتابعة على الويب"></li>
