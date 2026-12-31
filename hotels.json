@@ -240,8 +240,8 @@
    "مكيف هواء"
   ],
   "notes": [],
-  "price": null,
-  "cw": "الكود",
+  "price": "مثلًا ليلة ١٠ يناير: لشخصين أو ٣ أو ٤ أشخاص ١٠٤٫٨ ريال بدل ١٣١، شامل الضريبة وبدون وجبات",
+  "cw": "كود الخصم",
   "imgs": [
    "img/shurfat0.jpg",
    "img/shurfat1.jpg",
@@ -249,8 +249,8 @@
    "img/shurfat3.jpg",
    "img/shurfat4.jpg"
   ],
-  "video": "v/compare.mp4",
-  "poster": "v/compare.jpg",
+  "video": "v/eoy.mp4",
+  "poster": "v/eoy.jpg",
   "url": "https://www.bedinroom.com/hotels/shurfat-al-talayie-hotel",
   "maps": "https://www.google.com/maps/search/?api=1&query=21.4096807,39.8298752"
  },
@@ -1252,5 +1252,70 @@
   "poster": "v/marjan.jpg",
   "url": "https://www.bedinroom.com/hotels/hotel-marjan-al-dahabi",
   "maps": "https://www.google.com/maps/search/?api=1&query=24.4708529,39.6046685"
+ },
+ {
+  "k": "taj",
+  "name": "تاج بارك التيسير",
+  "area": "مكة المكرمة، جرول (حي التيسير)",
+  "dist": "٠٫٩ كم",
+  "dn": 0.9,
+  "stars": 4,
+  "addr": "حي التيسير، جرول، مكة المكرمة",
+  "amen": [
+   "خدمة المواصلات",
+   "إنترنت",
+   "مطعم",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "المسافة ٠٫٩ كم حسب بيدن روم، والطريق الفعلي أطول (خرائط قوقل ١٫٧ كم)",
+   "نفس السعر لشخصين أو ٣ أو ٤ أشخاص في الليالي اللي شيكنا عليها"
+  ],
+  "price": "مثلًا ليلة ١٠ يناير: لشخصين أو ٣ أو ٤ أشخاص ٢٢٠٫٥ ريال بدل ٣١٥، شامل الضريبة وبدون وجبات",
+  "cw": "كود الخصم",
+  "imgs": [
+   "img/taj0.jpg",
+   "img/taj1.jpg",
+   "img/taj2.jpg",
+   "img/taj3.jpg",
+   "img/taj4.jpg"
+  ],
+  "video": "v/eoy.mp4",
+  "poster": "v/eoy.jpg",
+  "url": "https://www.bedinroom.com/hotels/taj-park-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.4280818,39.8151713"
+ },
+ {
+  "k": "nasamatmk",
+  "name": "نسمات مكة",
+  "area": "مكة المكرمة، جرول",
+  "dist": "٠٫٦ كم",
+  "dn": 0.6,
+  "stars": 2,
+  "addr": "طريق أم القرى، جرول، مكة المكرمة",
+  "amen": [
+   "واي فاي مجاني",
+   "مطعم",
+   "المصاعد",
+   "مكيف هواء"
+  ],
+  "notes": [
+   "تقييم النزلاء ٩٫٢ من ١٠ (٢٠ تقييم)",
+   "المشي للحرم تقريبًا ١٠ إلى ٢٠ دقيقة حسب صفحة الفندق"
+  ],
+  "price": "مثلًا ليلة ١٠ يناير: لشخصين ٣٩٤٫٥ ريال بدل ٥٢٦، ولـ٣ أشخاص ٤٥٤٫٥ بدل ٦٠٦، شامل الضريبة وبدون وجبات",
+  "cw": "كود الخصم",
+  "imgs": [
+   "img/nasamatmk0.jpg",
+   "img/nasamatmk1.jpg",
+   "img/nasamatmk2.jpg",
+   "img/nasamatmk3.jpg",
+   "img/nasamatmk4.jpg"
+  ],
+  "video": "v/eoy.mp4",
+  "poster": "v/eoy.jpg",
+  "url": "https://www.bedinroom.com/hotels/nasamat-makkah-hotel",
+  "maps": "https://www.google.com/maps/search/?api=1&query=21.4245068,39.8149403"
  }
 ]
